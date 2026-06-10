@@ -1,1 +1,0 @@
-# 2026_B_PI_KPP_PZPI-23-7_Harnat_A_S
